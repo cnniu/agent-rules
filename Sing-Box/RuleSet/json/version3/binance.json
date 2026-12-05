@@ -3,7 +3,7 @@
   "rules": [
     {
       "domain": [
-        "binance.com",
+        "p2p.binance.com",
         "binance.info",
         "binance.vision"
       ],
